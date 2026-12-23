@@ -1,10 +1,12 @@
 <p align="center"><img src="Site/icon.png" width="88" alt="Dimmer icon"></p>
 
-# Dimmer
+# Lazy Project — Dimmer
 
 Control your Mac from your iPhone. Adjust the MacBook display and keyboard backlight, change supported BenQ monitor settings, or open a live desktop and use your phone as a mouse and keyboard.
 
-**Start with the Safari Home Screen app.** Build the Mac companion once, scan its QR code, and add Dimmer to your iPhone. This route needs no AltStore, IPA, App Store download, or iPhone signing renewal.
+**[Download Dimmer for Mac (.dmg)](https://github.com/sumitkumarraju/Dimmer/releases/download/v1.4.0/Dimmer-Mac-1.4.0-arm64.dmg)** · [Release notes and checksum](https://github.com/sumitkumarraju/Dimmer/releases/tag/v1.4.0)
+
+Install the Mac companion without Xcode, scan its QR code, and add Dimmer to your iPhone. This route needs no AltStore, IPA, App Store download, or iPhone signing renewal.
 
 [Install](#installation) · [Screen remote](#screen-remote) · [Monitor guide](docs/controls.md) · [How it works](#how-it-works) · [Troubleshooting](#troubleshooting) · [Development](docs/development.md)
 
@@ -28,11 +30,21 @@ The screenshot shows a test setup. Controls depend on the hardware macOS detects
 
 ## Installation
 
-### 1. Build Dimmer Mac
+### 1. Install Dimmer Mac
 
-You need an **Apple silicon Mac running macOS 14 or newer**, full Xcode, and an iPhone with a recent version of Safari. Keep both devices on the same trusted Wi-Fi network. Use iOS 17.1 or later for the browser’s live video player. The project includes the compiled web interface, so installing Dimmer requires no Node.js setup or external server.
+Requires an **Apple silicon Mac running macOS 14 or newer**. Intel Macs are unsupported. Use iOS 17.1 or later for live video in Safari.
 
-Install Xcode, launch it once to finish setup, then run these commands in Terminal on your Mac.
+1. Download the [DMG from GitHub Releases](https://github.com/sumitkumarraju/Dimmer/releases/tag/v1.4.0). Choose the file ending in `.dmg`.
+2. Quit any older copy. Open the DMG and drag **Dimmer Mac** into **Applications**.
+3. Eject the disk, open Dimmer Mac from Applications and look for the sun icon in your menu bar.
+
+> [!IMPORTANT]
+> This build is ad hoc signed and has not been notarized by Apple. If macOS cannot verify the developer, verify the download against the release checksum first. Only if you trust the app, after attempting to open it, choose **System Settings → Privacy & Security → Open Anyway** if offered. [Apple’s guidance](https://support.apple.com/en-us/102445) explains the risks. Leave Gatekeeper enabled.
+
+<details>
+<summary>Optional build from source with Xcode</summary>
+
+Install and launch full Xcode once, then run these commands in Terminal.
 
 ```sh
 git clone https://github.com/sumitkumarraju/Dimmer.git
@@ -40,9 +52,9 @@ cd Dimmer
 ./Build.command
 ```
 
-The script builds and verifies **Dimmer Mac.app**, then reveals it in Finder. Move the app into **Applications**, open it, and look for the sun icon in the menu bar. You can also [download the source ZIP](https://github.com/sumitkumarraju/Dimmer/archive/refs/heads/main.zip), extract it, open Terminal in that folder, and run `zsh Build.command`.
+Move the resulting app to Applications. Rebuilding can require fresh macOS permissions.
 
-This is a local, ad hoc signed build. Rebuilding can require macOS permissions again. The repository does not include a notarized installer.
+</details>
 
 ### 2. Add Dimmer to the iPhone Home Screen
 
