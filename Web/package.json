@@ -1,0 +1,8 @@
+{
+  "name":"dimmer-web",
+  "private":true,
+  "version":"1.4.0",
+  "scripts":{"build":"esbuild app.js --minify --bundle --platform=browser --target=safari17 --alias:stream=./stream.js --outfile=../Site/app.js"},
+  "dependencies":{"@noble/ciphers":"2.5.0","@noble/curves":"2.5.2","@noble/hashes":"2.5.1","jmuxer":"2.1.4"},
+  "devDependencies":{"esbuild":"0.28.2"}
+}

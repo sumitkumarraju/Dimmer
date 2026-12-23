@@ -1,0 +1,93 @@
+name: Dimmer
+options:
+  deploymentTarget:
+    iOS: "17.0"
+    macOS: "14.0"
+settings:
+  SWIFT_VERSION: "5.0"
+  MARKETING_VERSION: 1.4.0
+  CURRENT_PROJECT_VERSION: 6
+  ENABLE_USER_SCRIPT_SANDBOXING: NO
+  CODE_SIGN_STYLE: Automatic
+targets:
+  Dimmer:
+    platform: iOS
+    type: application
+    sources:
+      - Shared
+      - Phone
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.sumitkumarraju.dimmer
+      TARGETED_DEVICE_FAMILY: 1
+      ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    info:
+      path: Phone/Info.plist
+      properties:
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        NSCameraUsageDescription: Scan the pairing code shown by Dimmer on your Mac.
+        NSLocalNetworkUsageDescription: Find your paired Mac on Wi-Fi and send display and keyboard controls.
+        NSBonjourServices: ["_dimmer-ctl._tcp"]
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+  DimmerMac:
+    platform: macOS
+    type: application
+    sources:
+      - Shared
+      - Mac
+      - path: Site
+        type: folder
+        buildPhase: resources
+      - path: Vendor/m1ddc/LICENSE
+        buildPhase: resources
+    settings:
+      PRODUCT_NAME: Dimmer Mac
+      PRODUCT_BUNDLE_IDENTIFIER: com.sumitkumarraju.dimmer.mac
+      SWIFT_OBJC_BRIDGING_HEADER: Mac/Hardware.h
+      CODE_SIGN_IDENTITY: Apple Development
+      ARCHS: arm64
+    info:
+      path: Mac/Info.plist
+      properties:
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        CFBundleIconFile: Dimmer.icns
+        LSUIElement: true
+        NSScreenCaptureUsageDescription: Show your selected desktop on your paired iPhone when you enable Screen remote.
+        NSAccessibilityUsageDescription: Let your paired iPhone move the pointer, click and type during a Screen remote session.
+        NSLocalNetworkUsageDescription: Let your paired iPhone find this Mac and adjust its displays.
+        NSBonjourServices: ["_dimmer-ctl._tcp"]
+    postBuildScripts:
+      - name: Build monitor control
+        script: |
+          set -eu
+          BIN="$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH/m1ddc"
+          /usr/bin/clang -fmodules -O2 -arch arm64 -mmacosx-version-min=14.0 -I Vendor/m1ddc/headers Vendor/m1ddc/sources/*.m -framework CoreDisplay -o "$BIN"
+          /usr/bin/codesign -s "${EXPANDED_CODE_SIGN_IDENTITY:--}" --force "$BIN"
+        basedOnDependencyAnalysis: false
+  DimmerUITests:
+    platform: iOS
+    type: bundle.ui-testing
+    sources:
+      - Tests/DimmerUITests.swift
+    dependencies:
+      - target: Dimmer
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.sumitkumarraju.dimmer.uitests
+      GENERATE_INFOPLIST_FILE: YES
+      TARGETED_DEVICE_FAMILY: 1
+schemes:
+  Dimmer:
+    build:
+      targets:
+        Dimmer: all
+    test:
+      targets:
+        - DimmerUITests
+  DimmerMac:
+    build:
+      targets:
+        DimmerMac: all

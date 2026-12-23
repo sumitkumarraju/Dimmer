@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Dimmer"><meta name="theme-color" content="#10131b">
+<link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/icon.png"><link rel="icon" href="/icon.png"><link rel="stylesheet" href="/style.css">
+<title>Dimmer</title><script src="/app.js" defer></script></head>
+<body>
+<main><header><div><h1>Dimmer</h1><div id="status">Looking for your Mac…</div></div><button class="round" id="options" aria-label="Options">•••</button></header>
+<section hidden id="setup"><img src="/icon.png" alt="" width="68" height="68"><h2>One tap from your Home Screen</h2>
+<p id="steps">On your iPhone, tap Share in Safari, then Add to Home Screen. Turn on Open as Web App and tap Add. Open the Dimmer icon to pair.</p>
+<strong id="number"></strong><p id="help">Connect to the same trusted Wi-Fi as your Mac. Choose Add web app in Dimmer Mac.</p>
+<button id="pair" class="primary">Pair this device</button></section>
+<div id="home" hidden></div><div id="details" hidden></div>
+<dialog><h2>Connection</h2><p>Keep Dimmer Mac running on the same trusted Wi-Fi. To install, choose Share → Add to Home Screen in Safari.</p>
+<button id="again">Reconnect</button><button id="restore">Restore displays</button><button id="forget">Forget this Mac</button><button id="back">Done</button></dialog>
+</main>
+<div id="remote" hidden><div class="row"><select id="display" aria-label="Screen"></select><span id="rate"></span><button id="done">Done</button></div>
+<div id="viewport"><video muted playsinline autoplay disableRemotePlayback></video><div id="hint">Connecting…</div></div>
+<div id="tools"><small>Tap to click · Hold to right-click · Pinch to zoom</small>
+<nav><button data-mode="pointer" class="selected">Pointer</button><button data-mode="drag">Drag</button><button data-mode="scroll">Scroll</button><button id="keyboard">Type</button></nav></div>
+<form hidden><nav id="keys"></nav><div class="row"><input id="type" type="text" autocorrect="off" autocapitalize="off" autocomplete="off" maxlength="256" placeholder="Type on Mac"><button>Send</button><button id="hide" type="button">Hide</button></div></form></div>
+<div id="toast" role="alert" hidden></div></body></html>

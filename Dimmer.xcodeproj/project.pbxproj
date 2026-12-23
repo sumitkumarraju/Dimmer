@@ -1,0 +1,654 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01C8F28F95457E62F430C8D5 /* Hardware.m in Sources */ = {isa = PBXBuildFile; fileRef = 0900223E36E404F1E6FABD2F /* Hardware.m */; };
+		0BC2D946A0348C76CE5DF820 /* Remote.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6277B281FA0D0F9B5E0A341C /* Remote.swift */; };
+		0DC30777774C7C2047C376BC /* Desktop.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C5DBD11BD686B1A0A8117BE /* Desktop.swift */; };
+		278EF901CAC6B5AF7A0DC095 /* DimmerUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F853D03FA6271ACE3D7EEFC /* DimmerUITests.swift */; };
+		284E6B1C1B43E39AEE0B45B0 /* MacBookView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15F69DCF977D9AF47C90E8B2 /* MacBookView.swift */; };
+		3370F6D6B1F18B8F21672B23 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0D16850170026BF839F8116E /* Assets.xcassets */; };
+		41BA64E7DA7E328DF5ABE519 /* Dimmer.icns in Resources */ = {isa = PBXBuildFile; fileRef = 7D768D4F60C0405E2B034E04 /* Dimmer.icns */; };
+		5D58012FEDD6C7AE4ED83F36 /* Desktop.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C5DBD11BD686B1A0A8117BE /* Desktop.swift */; };
+		6D5721F813D7721C98569955 /* Video.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C6B34E317C470A54394B2BC /* Video.swift */; };
+		6F62743A0A919DCEB0AFBD7C /* Monitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB9B0E038EAC67DE0117A97E /* Monitor.swift */; };
+		72E4BB89DF8F8B807547F515 /* DesktopView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A551433F6D24B9E2784CCD1D /* DesktopView.swift */; };
+		74F588EE1231413A0CE2232D /* Retina.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD907074FF4B940A7FA5AC85 /* Retina.swift */; };
+		7B0AADAF34F05AA157D107CD /* DesktopLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E8F4B29CC61D6B2A77AF060 /* DesktopLink.swift */; };
+		7D05DAD6ED3955C5C70C04B0 /* Monitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB9B0E038EAC67DE0117A97E /* Monitor.swift */; };
+		8191438FD27087EB4EA98041 /* Host.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39B5E5D671044DEF51587FCE /* Host.swift */; };
+		826D447D7469E8DD34B60557 /* EW270Q.swift in Sources */ = {isa = PBXBuildFile; fileRef = 106353D500EE473E35ABABA4 /* EW270Q.swift */; };
+		87E08DA03F4DEE497E854615 /* VideoSurface.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09ACD20B8C5248F155B9B164 /* VideoSurface.swift */; };
+		9B43213A3F429C2208E35903 /* DesktopCanvas.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9D34078023BFFF42F3C8A3A /* DesktopCanvas.swift */; };
+		ABBB8CE47B40BD334393BC6D /* Desk.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07F94C32BFA6911E7C6E1709 /* Desk.swift */; };
+		AE11107E5420DA18ADF416CE /* WebHost.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D3223622F56D7F59BB199FF /* WebHost.swift */; };
+		BE19C5820A4B1DBC97B4ABD3 /* ScreenColor.m in Sources */ = {isa = PBXBuildFile; fileRef = 19642DE2CF4B944B0A108817 /* ScreenColor.m */; };
+		C23B8DAECCDE2B896B249BD1 /* Link.swift in Sources */ = {isa = PBXBuildFile; fileRef = F60EE5F54AEA949E65093E0E /* Link.swift */; };
+		C2DCC77669E44000FB51990A /* Pair.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FE748459E5B7E0E21AB87B1 /* Pair.swift */; };
+		C3A16813F1B563C809F41D1C /* RetinaController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0A7E27065FD2CC8527C0398 /* RetinaController.swift */; };
+		DB2ED995CCA295C23F87D7CD /* ScreenShare.swift in Sources */ = {isa = PBXBuildFile; fileRef = 421A024EC335AA0F49440796 /* ScreenShare.swift */; };
+		E6B5F9AA39F8B9DD03088771 /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = 76C24F33145F2496E321284E /* LICENSE */; };
+		ED62404F0B485C7E9BC0F7F2 /* Dimmer.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDFA9B10DFDC133AA283A008 /* Dimmer.swift */; };
+		F6DBE2752BEA8A337A441318 /* Site in Resources */ = {isa = PBXBuildFile; fileRef = C47B253EEEC97DB7C3DC7D8C /* Site */; };
+		F8224B4C61B628D00C14E184 /* Retina.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD907074FF4B940A7FA5AC85 /* Retina.swift */; };
+		F98A384396D3FB2D70DC8D26 /* MonitorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3840A2E02225F07A7C10D40 /* MonitorView.swift */; };
+		F9C9ACEB9B07FCCDAD05595F /* Link.swift in Sources */ = {isa = PBXBuildFile; fileRef = F60EE5F54AEA949E65093E0E /* Link.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		5F246A799568F496246D0229 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 32C0FF7AA72B015EEE2E35CC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E649CF991C48E2CE31A1DB5D;
+			remoteInfo = Dimmer;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		07F94C32BFA6911E7C6E1709 /* Desk.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Desk.swift; sourceTree = "<group>"; };
+		0900223E36E404F1E6FABD2F /* Hardware.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = Hardware.m; sourceTree = "<group>"; };
+		09ACD20B8C5248F155B9B164 /* VideoSurface.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoSurface.swift; sourceTree = "<group>"; };
+		0D16850170026BF839F8116E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		106353D500EE473E35ABABA4 /* EW270Q.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EW270Q.swift; sourceTree = "<group>"; };
+		13F5274E3029705858E81530 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		15F69DCF977D9AF47C90E8B2 /* MacBookView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacBookView.swift; sourceTree = "<group>"; };
+		19642DE2CF4B944B0A108817 /* ScreenColor.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ScreenColor.m; sourceTree = "<group>"; };
+		2E72D46C8BDFF0E754577535 /* DimmerMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DimmerMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		39B5E5D671044DEF51587FCE /* Host.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Host.swift; sourceTree = "<group>"; };
+		3F853D03FA6271ACE3D7EEFC /* DimmerUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DimmerUITests.swift; sourceTree = "<group>"; };
+		421A024EC335AA0F49440796 /* ScreenShare.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenShare.swift; sourceTree = "<group>"; };
+		6277B281FA0D0F9B5E0A341C /* Remote.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Remote.swift; sourceTree = "<group>"; };
+		65A9D53EB6ED9B7E3DBB1E8B /* Dimmer.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Dimmer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6C5DBD11BD686B1A0A8117BE /* Desktop.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Desktop.swift; sourceTree = "<group>"; };
+		7274A8D174ECD44A0428C551 /* DimmerUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = DimmerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		76C24F33145F2496E321284E /* LICENSE */ = {isa = PBXFileReference; path = LICENSE; sourceTree = "<group>"; };
+		7D768D4F60C0405E2B034E04 /* Dimmer.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = Dimmer.icns; sourceTree = "<group>"; };
+		7E8F4B29CC61D6B2A77AF060 /* DesktopLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesktopLink.swift; sourceTree = "<group>"; };
+		8FE748459E5B7E0E21AB87B1 /* Pair.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Pair.swift; sourceTree = "<group>"; };
+		9C6B34E317C470A54394B2BC /* Video.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Video.swift; sourceTree = "<group>"; };
+		9D3223622F56D7F59BB199FF /* WebHost.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebHost.swift; sourceTree = "<group>"; };
+		A551433F6D24B9E2784CCD1D /* DesktopView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesktopView.swift; sourceTree = "<group>"; };
+		B0A7E27065FD2CC8527C0398 /* RetinaController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RetinaController.swift; sourceTree = "<group>"; };
+		B3840A2E02225F07A7C10D40 /* MonitorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonitorView.swift; sourceTree = "<group>"; };
+		B6596BB4EA9DE8817F0D9745 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		C47B253EEEC97DB7C3DC7D8C /* Site */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Site; sourceTree = SOURCE_ROOT; };
+		E92F24A7A7F48AFE2F03D75D /* Hardware.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Hardware.h; sourceTree = "<group>"; };
+		E9D34078023BFFF42F3C8A3A /* DesktopCanvas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesktopCanvas.swift; sourceTree = "<group>"; };
+		EDFA9B10DFDC133AA283A008 /* Dimmer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dimmer.swift; sourceTree = "<group>"; };
+		F60EE5F54AEA949E65093E0E /* Link.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Link.swift; sourceTree = "<group>"; };
+		FB9B0E038EAC67DE0117A97E /* Monitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Monitor.swift; sourceTree = "<group>"; };
+		FD907074FF4B940A7FA5AC85 /* Retina.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Retina.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		07ECAB2816DE502E3FC74A4A /* Phone */ = {
+			isa = PBXGroup;
+			children = (
+				0D16850170026BF839F8116E /* Assets.xcassets */,
+				E9D34078023BFFF42F3C8A3A /* DesktopCanvas.swift */,
+				7E8F4B29CC61D6B2A77AF060 /* DesktopLink.swift */,
+				A551433F6D24B9E2784CCD1D /* DesktopView.swift */,
+				EDFA9B10DFDC133AA283A008 /* Dimmer.swift */,
+				13F5274E3029705858E81530 /* Info.plist */,
+				15F69DCF977D9AF47C90E8B2 /* MacBookView.swift */,
+				B3840A2E02225F07A7C10D40 /* MonitorView.swift */,
+				8FE748459E5B7E0E21AB87B1 /* Pair.swift */,
+				6277B281FA0D0F9B5E0A341C /* Remote.swift */,
+				09ACD20B8C5248F155B9B164 /* VideoSurface.swift */,
+			);
+			path = Phone;
+			sourceTree = "<group>";
+		};
+		989DF487B13642692CFD60F8 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				3F853D03FA6271ACE3D7EEFC /* DimmerUITests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		A34939327727C35023D70F3D /* m1ddc */ = {
+			isa = PBXGroup;
+			children = (
+				76C24F33145F2496E321284E /* LICENSE */,
+			);
+			name = m1ddc;
+			path = Vendor/m1ddc;
+			sourceTree = "<group>";
+		};
+		A59535373BE4AB1073B815DF /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				65A9D53EB6ED9B7E3DBB1E8B /* Dimmer.app */,
+				2E72D46C8BDFF0E754577535 /* DimmerMac.app */,
+				7274A8D174ECD44A0428C551 /* DimmerUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AD58F9EA7E86F837CAD97ED9 = {
+			isa = PBXGroup;
+			children = (
+				C47B253EEEC97DB7C3DC7D8C /* Site */,
+				A34939327727C35023D70F3D /* m1ddc */,
+				F0DB97A2FB688C1176EDB125 /* Mac */,
+				07ECAB2816DE502E3FC74A4A /* Phone */,
+				E0BCB6FE31F42BF71BBFAE05 /* Shared */,
+				989DF487B13642692CFD60F8 /* Tests */,
+				A59535373BE4AB1073B815DF /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E0BCB6FE31F42BF71BBFAE05 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				6C5DBD11BD686B1A0A8117BE /* Desktop.swift */,
+				F60EE5F54AEA949E65093E0E /* Link.swift */,
+				FB9B0E038EAC67DE0117A97E /* Monitor.swift */,
+				FD907074FF4B940A7FA5AC85 /* Retina.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		F0DB97A2FB688C1176EDB125 /* Mac */ = {
+			isa = PBXGroup;
+			children = (
+				07F94C32BFA6911E7C6E1709 /* Desk.swift */,
+				7D768D4F60C0405E2B034E04 /* Dimmer.icns */,
+				106353D500EE473E35ABABA4 /* EW270Q.swift */,
+				E92F24A7A7F48AFE2F03D75D /* Hardware.h */,
+				0900223E36E404F1E6FABD2F /* Hardware.m */,
+				39B5E5D671044DEF51587FCE /* Host.swift */,
+				B6596BB4EA9DE8817F0D9745 /* Info.plist */,
+				B0A7E27065FD2CC8527C0398 /* RetinaController.swift */,
+				19642DE2CF4B944B0A108817 /* ScreenColor.m */,
+				421A024EC335AA0F49440796 /* ScreenShare.swift */,
+				9C6B34E317C470A54394B2BC /* Video.swift */,
+				9D3223622F56D7F59BB199FF /* WebHost.swift */,
+			);
+			path = Mac;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		86BC734A216767D68710F3CA /* DimmerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8AC556CFB70EEF7468BC307C /* Build configuration list for PBXNativeTarget "DimmerUITests" */;
+			buildPhases = (
+				E7004C688C86378A33EA2E3B /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				05106745B64CACC2A831F8DE /* PBXTargetDependency */,
+			);
+			name = DimmerUITests;
+			packageProductDependencies = (
+			);
+			productName = DimmerUITests;
+			productReference = 7274A8D174ECD44A0428C551 /* DimmerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		E649CF991C48E2CE31A1DB5D /* Dimmer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0DD38F4AF86B6BFA38184231 /* Build configuration list for PBXNativeTarget "Dimmer" */;
+			buildPhases = (
+				DF3465CE2CF1FF81DF26A70D /* Sources */,
+				0A5694471692E1BF39FAA6D6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Dimmer;
+			packageProductDependencies = (
+			);
+			productName = Dimmer;
+			productReference = 65A9D53EB6ED9B7E3DBB1E8B /* Dimmer.app */;
+			productType = "com.apple.product-type.application";
+		};
+		FA45B71689D030E101C016C9 /* DimmerMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A2E47D47F5EA195533F07612 /* Build configuration list for PBXNativeTarget "DimmerMac" */;
+			buildPhases = (
+				D44D940AAC771F7312075C12 /* Sources */,
+				150317AC1B1AC2A311F63221 /* Resources */,
+				E1B25EDDDA12266325B1195B /* Build monitor control */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DimmerMac;
+			packageProductDependencies = (
+			);
+			productName = DimmerMac;
+			productReference = 2E72D46C8BDFF0E754577535 /* DimmerMac.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		32C0FF7AA72B015EEE2E35CC /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					86BC734A216767D68710F3CA = {
+						ProvisioningStyle = Automatic;
+						TestTargetID = E649CF991C48E2CE31A1DB5D;
+					};
+					E649CF991C48E2CE31A1DB5D = {
+						ProvisioningStyle = Automatic;
+					};
+					FA45B71689D030E101C016C9 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = BCEAADC33415C1C6D9937065 /* Build configuration list for PBXProject "Dimmer" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = AD58F9EA7E86F837CAD97ED9;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A59535373BE4AB1073B815DF /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E649CF991C48E2CE31A1DB5D /* Dimmer */,
+				FA45B71689D030E101C016C9 /* DimmerMac */,
+				86BC734A216767D68710F3CA /* DimmerUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0A5694471692E1BF39FAA6D6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3370F6D6B1F18B8F21672B23 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		150317AC1B1AC2A311F63221 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				41BA64E7DA7E328DF5ABE519 /* Dimmer.icns in Resources */,
+				E6B5F9AA39F8B9DD03088771 /* LICENSE in Resources */,
+				F6DBE2752BEA8A337A441318 /* Site in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		E1B25EDDDA12266325B1195B /* Build monitor control */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Build monitor control";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -eu\nBIN=\"$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH/m1ddc\"\n/usr/bin/clang -fmodules -O2 -arch arm64 -mmacosx-version-min=14.0 -I Vendor/m1ddc/headers Vendor/m1ddc/sources/*.m -framework CoreDisplay -o \"$BIN\"\n/usr/bin/codesign -s \"${EXPANDED_CODE_SIGN_IDENTITY:--}\" --force \"$BIN\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D44D940AAC771F7312075C12 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ABBB8CE47B40BD334393BC6D /* Desk.swift in Sources */,
+				0DC30777774C7C2047C376BC /* Desktop.swift in Sources */,
+				826D447D7469E8DD34B60557 /* EW270Q.swift in Sources */,
+				01C8F28F95457E62F430C8D5 /* Hardware.m in Sources */,
+				8191438FD27087EB4EA98041 /* Host.swift in Sources */,
+				C23B8DAECCDE2B896B249BD1 /* Link.swift in Sources */,
+				7D05DAD6ED3955C5C70C04B0 /* Monitor.swift in Sources */,
+				74F588EE1231413A0CE2232D /* Retina.swift in Sources */,
+				C3A16813F1B563C809F41D1C /* RetinaController.swift in Sources */,
+				BE19C5820A4B1DBC97B4ABD3 /* ScreenColor.m in Sources */,
+				DB2ED995CCA295C23F87D7CD /* ScreenShare.swift in Sources */,
+				6D5721F813D7721C98569955 /* Video.swift in Sources */,
+				AE11107E5420DA18ADF416CE /* WebHost.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DF3465CE2CF1FF81DF26A70D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5D58012FEDD6C7AE4ED83F36 /* Desktop.swift in Sources */,
+				9B43213A3F429C2208E35903 /* DesktopCanvas.swift in Sources */,
+				7B0AADAF34F05AA157D107CD /* DesktopLink.swift in Sources */,
+				72E4BB89DF8F8B807547F515 /* DesktopView.swift in Sources */,
+				ED62404F0B485C7E9BC0F7F2 /* Dimmer.swift in Sources */,
+				F9C9ACEB9B07FCCDAD05595F /* Link.swift in Sources */,
+				284E6B1C1B43E39AEE0B45B0 /* MacBookView.swift in Sources */,
+				6F62743A0A919DCEB0AFBD7C /* Monitor.swift in Sources */,
+				F98A384396D3FB2D70DC8D26 /* MonitorView.swift in Sources */,
+				C2DCC77669E44000FB51990A /* Pair.swift in Sources */,
+				0BC2D946A0348C76CE5DF820 /* Remote.swift in Sources */,
+				F8224B4C61B628D00C14E184 /* Retina.swift in Sources */,
+				87E08DA03F4DEE497E854615 /* VideoSurface.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E7004C688C86378A33EA2E3B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				278EF901CAC6B5AF7A0DC095 /* DimmerUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		05106745B64CACC2A831F8DE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E649CF991C48E2CE31A1DB5D /* Dimmer */;
+			targetProxy = 5F246A799568F496246D0229 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1109C8FE9B82ECA20A7BA799 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 6;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.4.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		1A2D3B2B7CF0BF40B93563D3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 6;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.4.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		83DFB21210AA394A0E82FFB4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Phone/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sumitkumarraju.dimmer;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A3ADC61124634D4365843D6B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Phone/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sumitkumarraju.dimmer;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		BA66247C84A334C71F8EC37E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sumitkumarraju.dimmer.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = Dimmer;
+			};
+			name = Debug;
+		};
+		BFE5B8D7B8E2458E08FC8436 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Mac/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sumitkumarraju.dimmer.mac;
+				PRODUCT_NAME = "Dimmer Mac";
+				SDKROOT = macosx;
+				SWIFT_OBJC_BRIDGING_HEADER = Mac/Hardware.h;
+			};
+			name = Debug;
+		};
+		F6053431003D4E7611492320 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Mac/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sumitkumarraju.dimmer.mac;
+				PRODUCT_NAME = "Dimmer Mac";
+				SDKROOT = macosx;
+				SWIFT_OBJC_BRIDGING_HEADER = Mac/Hardware.h;
+			};
+			name = Release;
+		};
+		F73EACCBD5E86999860649F6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sumitkumarraju.dimmer.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = Dimmer;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0DD38F4AF86B6BFA38184231 /* Build configuration list for PBXNativeTarget "Dimmer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				83DFB21210AA394A0E82FFB4 /* Debug */,
+				A3ADC61124634D4365843D6B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8AC556CFB70EEF7468BC307C /* Build configuration list for PBXNativeTarget "DimmerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BA66247C84A334C71F8EC37E /* Debug */,
+				F73EACCBD5E86999860649F6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A2E47D47F5EA195533F07612 /* Build configuration list for PBXNativeTarget "DimmerMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BFE5B8D7B8E2458E08FC8436 /* Debug */,
+				F6053431003D4E7611492320 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BCEAADC33415C1C6D9937065 /* Build configuration list for PBXProject "Dimmer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1109C8FE9B82ECA20A7BA799 /* Debug */,
+				1A2D3B2B7CF0BF40B93563D3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 32C0FF7AA72B015EEE2E35CC /* Project object */;
+}
